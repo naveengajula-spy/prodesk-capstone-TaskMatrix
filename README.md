@@ -56,7 +56,7 @@ Roles only control what the UI shows and allows. Authentication is mocked, so th
 
 ## Wireframes
 
-Figma: **ADD_YOUR_PUBLIC_FIGMA_LINK_HERE**
+Figma: Figma: [TaskMatrix Wireframes](https://www.figma.com/design/NTLhD8BkhiMvoUBlXbydnk/TaskMatrix-Wireframes?node-id=0-1&t=JdP0pYFpReBSnAhn-1)
 
 Three viewports, each designed for desktop and mobile.
 
