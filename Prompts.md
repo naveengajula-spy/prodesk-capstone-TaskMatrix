@@ -12,8 +12,12 @@ This file records the prompts I actually used while planning TaskMatrix, what I 
 
 **What I got back:** A recommendation to build TaskMatrix on the Frontend track, a draft PRD (README), wireframes for three screens, a Zustand state tree and a list of mock API endpoints.
 
-**What I decided / changed:** _Write 2 or 3 lines in your own words after reviewing the drafts._
+**What I decided / changed:** I went with TaskMatrix on the Frontend track because I want to practise drag and drop and state management.
 
-## Follow-up prompts
+## Prompt 2: Setup help
 
-_Add each new prompt here as you use it: the prompt, what came back, and what you changed._
+**My prompt:** Asked for step-by-step help, as a beginner, to upload the files to GitHub and bring the wireframes into Figma.
+
+**What I got back:** Upload steps, a fix for the empty repository branch error, and a copy-paste method for importing the SVG wireframes.
+
+**What I did:** Created the public repository, uploaded the files and set up the Figma file.
