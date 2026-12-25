@@ -3,7 +3,13 @@
 A Kanban-style project management app for small software teams. Think of a lighter Jira: create tasks, assign them, drag them across the board, and see what is overdue without asking anyone.
 
 **Track:** Frontend  
-**Status:** Sprint 13, planning and design. No application code yet.
+**Status:** Sprint 14, walking skeleton: register, log in, log out and a protected dashboard.
+
+## Run locally
+
+1. Create a Supabase project.
+2. Copy `.env.example` to `.env.local` and fill in your project URL and publishable key.
+3. Run `npm install`, then `npm run dev`.
 
 ## Why this project
 
@@ -16,12 +22,15 @@ Most of the work here is on the client side: drag and drop, shared state across 
 | Admin | Create projects, create, edit and delete any task, assign tasks, change member roles |
 | Member | Create tasks, edit and move tasks assigned to them, view the whole board |
 
-Roles only control what the UI shows and allows. Authentication is mocked, so this is not real security.
+Authentication uses Supabase Auth. Roles are planned and will only control what the UI shows and allows, so they are not real security yet.
 
 ## Core features
 
 **P0: MVP (Sprint 14)**
-- Mock login with Admin and Member demo accounts
+- Register, log in and log out with Supabase Auth
+- Protected dashboard
+
+**P0: Board (moved to Sprint 15)**
 - Project board with four columns: To Do, In Progress, In Review, Done
 - Create, edit and delete tasks
 - Drag and drop tasks between columns and within a column
@@ -51,6 +60,7 @@ Roles only control what the UI shows and allows. Authentication is mocked, so th
 | State | Zustand with the persist middleware |
 | Drag and drop | dnd-kit |
 | Forms and validation | React Hook Form, Zod |
+| Auth | Supabase Auth |
 | Data | Seed data in `db.json`, changes saved to LocalStorage |
 | Deployment | Vercel |
 
@@ -71,6 +81,8 @@ On mobile the sidebar collapses into a menu, one column is shown at a time with 
 | Route | Screen |
 |---|---|
 | `/login` | Login |
+| `/register` | Register |
+| `/dashboard` | Protected dashboard |
 | `/projects/[projectId]` | Board |
 | `/projects/[projectId]/tasks/[taskId]` | Task details |
 
@@ -88,7 +100,6 @@ The UI calls these through one service layer (`lib/api`), never LocalStorage dir
 
 | Method | Endpoint | Purpose |
 |---|---|---|
-| POST | `/api/auth/login` | Log in with a demo account |
 | GET | `/api/users` | List team members |
 | PATCH | `/api/users/:id` | Change a member's role (Admin) |
 | GET | `/api/projects` | List projects |
@@ -103,8 +114,8 @@ The UI calls these through one service layer (`lib/api`), never LocalStorage dir
 
 | Sprint | Goal |
 |---|---|
-| 14 | MVP (P0) |
-| 15 | Full CRUD and P1 features |
+| 14 | Auth and route protection |
+| 15 | Board (P0), full CRUD and P1 features |
 | 16 | AI feature and UX polish |
 | 17 | CI/CD, final deployment |
 

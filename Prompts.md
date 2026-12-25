@@ -21,3 +21,11 @@ This file records the prompts I actually used while planning TaskMatrix, what I 
 **What I got back:** Upload steps, a fix for the empty repository branch error, and a copy-paste method for importing the SVG wireframes.
 
 **What I did:** Created the public repository, uploaded the files and set up the Figma file.
+
+## Prompt 3: Sprint 14 walking skeleton
+
+**My prompt** (translated from Telugu-English, shared along with the Sprint 14 brief): "Do the same for this one too."
+
+**What I got back:** A question about my track, because I first picked Fullstack while my README said Frontend. Then Next.js code for register, login, logout, a protected dashboard with `proxy.ts`, a Zustand auth store and Supabase Auth.
+
+**What I decided:** I stayed on the Frontend track.
